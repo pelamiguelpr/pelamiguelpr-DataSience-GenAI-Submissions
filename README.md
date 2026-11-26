@@ -15,6 +15,7 @@ This repository contains all assignment notebooks, data anlysis, and code develo
 - [Assignment 7: Modelling Hackathon](Assignment_7/5_02_Modelling_Hackathon_COMPLETED.ipynb)
 - [Assignment 8: Dense Neural Network](Assignment_8/6_02_DNN_101_COMPLETED.ipynb)
 - [Assignment 9: Convolutional Neural Networks](Assignment_9/7_01_convolutional_neural_networks_COMPLETED.ipynb)
+- [Assignment 10: Transformer, Backbone and Finetuning](Assignment_10/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb)
 
 ## License 
 
