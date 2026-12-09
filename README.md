@@ -11,40 +11,55 @@ Use the links below to open a notebook on GitHub. Each notebook also has an **Op
 
 ## Contents
 
-### Part 1: Data preparation and exploratory analysis
+### Assignment 1: Data preparation and exploratory analysis
 
-| # | Notebook | Topics | Data |
-|---|----------|--------|------|
-| 1 | [Data and Feature Engineering in pandas](Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb) | Loading data, data types, feature engineering | Module data |
-| 2 | [Joining DataFrames](Assignment_2/2_02_Joining_DataFrames_COMPLETED.ipynb) | Inner, left, right and outer joins; checking row counts after a merge | Module data |
-| 3 | [Calculated Fields, Indexing and Subsetting](Assignment_3/2_03_Calculated_Fields,_Indexing_and_SubsettingCOMPLETED.ipynb) | Derived columns, `loc`/`iloc`, filtering | Module data |
-| 4 | [Transforms and Concatenation](Assignment_4/2_04_Transforms_and_Concatenation_COMPLETED.ipynb) | Reshaping, type conversion, stacking monthly sheets | Sales workbook (`fake_sales.xlsx`) |
-| 5 | [Exploratory Data Analysis](Assignment_5/2_05_Exploratory_Data_Analysis_COMPLETED.ipynb) | Missing values, distributions, skew, group comparisons | Titanic |
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [2.01 Data and Feature Engineering in pandas](Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb) | Loading data, data types, feature engineering | Module data |
+| [2.02 Joining DataFrames](Assignment_1/2_02_Joining_DataFrames_COMPLETED.ipynb) | Inner, left, right and outer joins; checking row counts after a merge | Module data |
+| [2.03 Calculated Fields, Indexing and Subsetting](Assignment_1/2_03_Calculated_Fields,_Indexing_and_SubsettingCOMPLETED.ipynb) | Derived columns, `loc`/`iloc`, filtering | Module data |
+| [2.04 Transforms and Concatenation](Assignment_1/2_04_Transforms_and_Concatenation_COMPLETED.ipynb) | Reshaping, type conversion, stacking monthly sheets | Sales workbook (`fake_sales.xlsx`) |
+| [2.05 Exploratory Data Analysis](Assignment_1/2_05_Exploratory_Data_Analysis_COMPLETED.ipynb) | Missing values, distributions, skew, group comparisons | Titanic |
 
-### Part 2: Classical machine learning
+### Assignment 2: Regression and decision trees
 
-| # | Notebook | Topics | Data |
-|---|----------|--------|------|
-| 6a | [Linear Regression: Statistics vs Machine Learning](Assignment_6/4_01_Linear_Regression_%28statistics_vs_machine_learning%29_COMPLETED.ipynb) | OLS inference vs predictive modelling, train-test split, LASSO | Boston housing |
-| 6b | [Logistic Regression](Assignment_6/4_02_Logistics_Regression_COMPLETED.ipynb) | Binary classification, scaling, accuracy and the confusion matrix | Breast cancer (scikit-learn) |
-| 6c | [Decision Trees](Assignment_6/4_01_Decision_Trees_COMPLETED.ipynb) | Tree models, hyperparameter search, precision, recall and F1; choosing a metric from the cost of errors | Breast cancer (scikit-learn) |
-| 7a | [Random Forest and Gradient Boosting](Assignment_7/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb) | Ensembles (RF, GBDT, XGBoost), randomised search, overfitting, asymmetric credit risk | Credit data |
-| 7b | [Modelling Hackathon](Assignment_7/5_02_Modelling_Hackathon_COMPLETED.ipynb) | End-to-end project: cleaning, encoding, modelling and evaluation | Student performance |
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [4.01 Linear Regression: Statistics vs Machine Learning](Assignment_2/4_01_Linear_Regression_%28statistics_vs_machine_learning%29_COMPLETED.ipynb) | OLS inference vs predictive modelling, train-test split, LASSO | Boston housing |
+| [4.01 Decision Trees](Assignment_2/4_01_Decision_Trees_COMPLETED.ipynb) | Tree models, hyperparameter search, precision, recall and F1; choosing a metric from the cost of errors | Breast cancer (scikit-learn) |
+| [4.02 Logistic Regression](Assignment_2/4_02_Logistics_Regression_COMPLETED.ipynb) | Binary classification, scaling, accuracy and the confusion matrix | Breast cancer (scikit-learn) |
 
-### Part 3: Deep learning and generative AI
+### Assignment 3: Ensemble models and the modelling hackathon
 
-| # | Notebook | Topics | Data |
-|---|----------|--------|------|
-| 8a | [Logistic Regression in PyTorch](Assignment_8/6_01_logistic_regression_in_pytorch_COMPLETED.ipynb) | Tensors, training loops, loss | Breast cancer (scikit-learn) |
-| 8b | [Dense Neural Network](Assignment_8/6_02_DNN_101_COMPLETED.ipynb) | Fully connected networks, epochs, batches, architecture comparison | Diabetes (scikit-learn) |
-| 8c | [Machine Learning in Practice](Assignment_8/6_03_ML_in_practice_COMPLETED.ipynb) | Under- and overfitting, class imbalance, class weights, thresholds, SMOTE | Synthetic data |
-| 9 | [Convolutional Neural Networks](Assignment_9/7_01_convolutional_neural_networks_COMPLETED.ipynb) | Convolution, pooling, batch normalisation, early stopping | Chest X-ray pneumonia (Kaggle) |
-| 10 | [Transformers: Backbone and Fine-tuning](Assignment_10/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb) | BERT embeddings, frozen backbone vs full fine-tuning, sentiment classification | IMDB reviews |
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [5.01 Random Forest and Gradient Boosting](Assignment_3/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb) | Ensembles (RF, GBDT, XGBoost), randomised search, overfitting, asymmetric credit risk | Credit data |
+| [5.02 Modelling Hackathon](Assignment_3/5_02_Modelling_Hackathon_COMPLETED.ipynb) | End-to-end project: cleaning, encoding, modelling and evaluation | Student performance |
+
+### Assignment 4: Neural networks and machine learning in practice
+
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [6.01 Logistic Regression in PyTorch](Assignment_4/6_01_logistic_regression_in_pytorch_COMPLETED.ipynb) | Tensors, training loops, loss | Breast cancer (scikit-learn) |
+| [6.02 Dense Neural Network](Assignment_4/6_02_DNN_101_COMPLETED.ipynb) | Fully connected networks, epochs, batches, architecture comparison | Diabetes (scikit-learn) |
+| [6.03 Machine Learning in Practice](Assignment_4/6_03_ML_in_practice_COMPLETED.ipynb) | Under- and overfitting, class imbalance, class weights, thresholds, SMOTE | Synthetic data |
+
+### Assignment 5: Computer vision
+
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [7.01 Convolutional Neural Networks](Assignment_5/7_01_convolutional_neural_networks_COMPLETED.ipynb) | Convolution, pooling, batch normalisation, early stopping | Chest X-ray pneumonia (Kaggle) |
+
+### Assignment 6: Transformers and generative AI
+
+| Notebook | Topics | Data |
+|----------|--------|------|
+| [8.01 Transformers: Backbone and Fine-tuning](Assignment_6/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb) | BERT embeddings, frozen backbone vs full fine-tuning, sentiment classification | IMDB reviews |
 
 ## Repository structure
 
 ```
-├── Assignment_1/  … Assignment_10/   completed notebooks (one folder per weekly submission)
+├── Assignment_1/ … Assignment_6/   completed notebooks, one folder per assignment
 ├── LICENSE
 └── README.md
 ```
