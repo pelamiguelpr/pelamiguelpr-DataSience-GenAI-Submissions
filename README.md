@@ -56,10 +56,21 @@ Use the links below to open a notebook on GitHub. Each notebook also has an **Op
 |----------|--------|------|
 | [8.01 Transformers: Backbone and Fine-tuning](Assignment_6/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb) | BERT embeddings, frozen backbone vs full fine-tuning, sentiment classification | IMDB reviews |
 
+### Additional notebooks (no exercises)
+
+These module notebooks (3.0X, 6.X and 7.X) have no exercises to submit, so they are kept as reference material in [`Additional_Notebooks/`](Additional_Notebooks/). They are the lecturer's teaching notebooks, unchanged apart from the **Open in Colab** link.
+
+| Notebook | Topics |
+|----------|--------|
+| [3.0X Statistical Exploratory Data Analysis](Additional_Notebooks/3_0X_Statistical_Exploratory_Data_Analysis.ipynb) | Statistical EDA |
+| [6.X Fundamental Mathematics for Deep Learning](Additional_Notebooks/6_X_fundamental_math_for_DL.ipynb) | Optional: the maths behind deep learning |
+| [7.X Illustrated Self-Attention](Additional_Notebooks/7_X_illustrated_self_attention_.ipynb) | Optional: self-attention worked through step by step |
+
 ## Repository structure
 
 ```
 ├── Assignment_1/ … Assignment_6/   completed notebooks, one folder per assignment
+├── Additional_Notebooks/           module notebooks without exercises (reference)
 ├── LICENSE
 └── README.md
 ```
@@ -70,7 +81,7 @@ Python, pandas, NumPy, scikit-learn, XGBoost, imbalanced-learn, PyTorch, Hugging
 
 ## Acknowledgements
 
-The notebook templates and exercises come from the IB2AD0 module teaching materials (Warwick Business School). My completed code, outputs and written answers are my own.
+The notebook templates and exercises come from the IB2AD0 module teaching materials (Warwick Business School). My completed code, outputs and written answers are my own. The notebooks in `Additional_Notebooks/` are by Michael Mortenson (Warwick), from the [module repository](https://github.com/MJMortensonWarwick/ib2ad0_data_science_generativeai), shared under the MIT License.
 
 ## Licence
 
