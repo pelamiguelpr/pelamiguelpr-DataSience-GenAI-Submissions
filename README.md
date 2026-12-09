@@ -58,21 +58,10 @@ Use the links below to open a notebook on GitHub. Each notebook also has an **Op
 
 ### Additional notebooks (no exercises)
 
-These module notebooks have no exercises to submit, so they are kept as reference material in [`Additional_Notebooks/`](Additional_Notebooks/). They are the lecturer's teaching notebooks, unchanged apart from the **Open in Colab** link.
+These module notebooks (3.0X, 6.X and 7.X) have no exercises to submit, so they are kept as reference material in [`Additional_Notebooks/`](Additional_Notebooks/). They are the lecturer's teaching notebooks, unchanged apart from the **Open in Colab** link.
 
 | Notebook | Topics |
 |----------|--------|
-| [1.01 Variables](Additional_Notebooks/1_01_variables.ipynb) | Python basics: assigning and naming variables |
-| [1.02 Numbers](Additional_Notebooks/1_02_numbers.ipynb) | Integers, floats and arithmetic |
-| [1.03 Strings](Additional_Notebooks/1_03_strings.ipynb) | String methods, slicing and formatting |
-| [1.04 Lists](Additional_Notebooks/1_04_lists.ipynb) | Creating, indexing and changing lists |
-| [1.05 Dictionaries](Additional_Notebooks/1_05_dictionaries.ipynb) | Key-value pairs |
-| [1.06 Other Data Structures](Additional_Notebooks/1_06_other_data_structures.ipynb) | Tuples and sets |
-| [1.07 Booleans](Additional_Notebooks/1_07_booleans.ipynb) | True/False values and comparisons |
-| [1.08 If Statements](Additional_Notebooks/1_08_if_statements.ipynb) | Conditional logic |
-| [1.09 Loops](Additional_Notebooks/1_09_loops.ipynb) | `for` and `while` loops |
-| [1.10 Functions](Additional_Notebooks/1_10_functions.ipynb) | Defining and calling functions |
-| [1.11 Classes and OOP](Additional_Notebooks/1_11_classes_and_oop.ipynb) | Classes, objects and methods |
 | [3.0X Statistical Exploratory Data Analysis](Additional_Notebooks/3_0X_Statistical_Exploratory_Data_Analysis.ipynb) | Statistical EDA |
 | [6.X Fundamental Mathematics for Deep Learning](Additional_Notebooks/6_X_fundamental_math_for_DL.ipynb) | Optional: the maths behind deep learning |
 | [7.X Illustrated Self-Attention](Additional_Notebooks/7_X_illustrated_self_attention_.ipynb) | Optional: self-attention worked through step by step |
