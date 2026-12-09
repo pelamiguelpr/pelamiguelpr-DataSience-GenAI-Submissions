@@ -69,8 +69,8 @@ These module notebooks (3.0X, 6.X and 7.X) have no exercises to submit, so they 
 ## Repository structure
 
 ```
-├── Assignment_1/ … Assignment_6/   completed notebooks, one folder per assignment
-├── Additional_Notebooks/           module notebooks without exercises (reference)
+├── Assignment_1/ … Assignment_6/
+├── Additional_Notebooks/
 ├── LICENSE
 └── README.md
 ```
